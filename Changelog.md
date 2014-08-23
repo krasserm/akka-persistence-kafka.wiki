@@ -1,6 +1,6 @@
 ### Changes between 0.2.1 and 0.3
 
-- Write scalability improvements ([#6](https://github.com/krasserm/akka-persistence-kafka/issues/6))
+- Write throughput improvements ([#6](https://github.com/krasserm/akka-persistence-kafka/issues/6))
 - Proper topic name encoding ([#5](https://github.com/krasserm/akka-persistence-kafka/issues/5))
 
 ### Changes between 0.2 and 0.2.1
