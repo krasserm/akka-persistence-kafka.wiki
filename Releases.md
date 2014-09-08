@@ -1,2 +1,3 @@
+- [0.3.2](https://github.com/krasserm/akka-persistence-kafka/issues?q=milestone%3A0.3.2+is%3Aclosed)
 - [0.3.1](https://github.com/krasserm/akka-persistence-kafka/issues?q=milestone%3A0.3.1+is%3Aclosed)
 - [older](Changelog)
